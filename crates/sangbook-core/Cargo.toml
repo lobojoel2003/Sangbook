@@ -1,0 +1,42 @@
+[package]
+name = "sangbook-core"
+description = "Domain core for Sangbook: encrypted ledger, state rules engine, forms, certification batches and reports for wild ginseng dealers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+build = "build.rs"
+
+[features]
+default = []
+# Read legal-for-trade scales over RS-232 / USB serial.
+serial = ["dep:serialport"]
+# Send queued text receipts through an SMS gateway when online.
+net = ["dep:ureq"]
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+log.workspace = true
+base64.workspace = true
+rusqlite = { version = "0.37", default-features = false, features = ["bundled-sqlcipher-vendored-openssl", "chrono"] }
+argon2 = { version = "0.5", default-features = false, features = ["alloc"] }
+chacha20poly1305 = { version = "0.10", default-features = false, features = ["alloc"] }
+getrandom = "0.2"
+zeroize = "1"
+sha2 = "0.10"
+hmac = "0.12"
+hex = "0.4"
+data-encoding = "2"
+qrcode = { version = "0.14", default-features = false }
+csv = "1"
+serialport = { version = "4", optional = true, default-features = false }
+ureq = { version = "2", optional = true, default-features = false, features = ["tls"] }
+
+[dev-dependencies]
+tempfile = "3"
