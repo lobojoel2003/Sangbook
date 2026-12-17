@@ -1,0 +1,20 @@
+# Build output
+/target
+/dist
+node_modules/
+src-tauri/gen/
+src-tauri/icons/android/
+src-tauri/icons/ios/
+
+# Local ledgers and test output
+.sangbook-dev/
+test-results/
+playwright-report/
+*.sangbook-backup
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
