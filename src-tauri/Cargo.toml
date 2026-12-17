@@ -1,0 +1,34 @@
+[package]
+name = "sangbook"
+description = "Sangbook desktop app: purchase records and certification for wild ginseng dealers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+default-run = "sangbook"
+
+[lib]
+name = "sangbook_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+sangbook-core = { workspace = true, features = ["serial", "net"] }
+serde.workspace = true
+serde_json.workspace = true
+log.workspace = true
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-window-state = "2"
+env_logger = { version = "0.11", default-features = false, features = ["humantime"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Use udev on Linux so USB scales are listed with their make and model.
+serialport = { version = "4", default-features = true }

@@ -1,0 +1,55 @@
+{
+  "name": "sangbook",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Purchase records and certification for wild ginseng dealers",
+  "license": "GPL-3.0-or-later",
+  "author": "Joel Stain Lobo",
+  "homepage": "https://github.com/lobojoel2003/Sangbook",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lobojoel2003/Sangbook.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:browser": "concurrently -k -n bridge,ui \"npm:bridge:demo\" \"vite\"",
+    "bridge:demo": "cargo run -q -p sangbook-cli -- bridge --demo --data-dir .sangbook-dev --now 2026-12-17T14:20:00",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "screenshots": "node scripts/screenshots.mjs",
+    "rules:validate": "node scripts/validate-rules.mjs && cargo run -q -p sangbook-cli -- rules validate rules",
+    "version:check": "node scripts/version.mjs check",
+    "version:set": "node scripts/version.mjs set",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "concurrently": "^10.1.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

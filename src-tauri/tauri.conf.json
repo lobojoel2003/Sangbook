@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Sangbook",
+  "version": "../package.json",
+  "identifier": "io.github.lobojoel2003.sangbook",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Sangbook",
+        "width": 1380,
+        "height": 900,
+        "minWidth": 1120,
+        "minHeight": 720,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; script-src 'self'; connect-src ipc: http://ipc.localhost",
+      "freezePrototype": true
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Business",
+    "publisher": "Sangbook",
+    "homepage": "https://github.com/lobojoel2003/Sangbook",
+    "copyright": "Copyright © 2026 Joel Stain Lobo. GPL-3.0-or-later; state rules data Apache-2.0.",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE",
+    "shortDescription": "Purchase records and certification for wild ginseng dealers",
+    "longDescription": "Sangbook replaces the triplicate purchase pad: it records each wild ginseng purchase at the buying table with ID scanning, live scale weights and state season checks, prints the state's forms, builds certification packets and the annual report, all in an encrypted ledger that works offline.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "linux": {
+      "deb": {
+        "section": "office"
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15",
+      "signingIdentity": "-"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
