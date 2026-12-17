@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in Sangbook does not work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please never attach a real ledger, real digger details or ID scans."
+  - type: input
+    id: version
+    attributes:
+      label: Sangbook version and build
+      description: Settings → About, e.g. 1.0.0+build.42.1a2b3c4d5e
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened
+      description: Steps to reproduce, what you expected and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Scale or ID scanner (if relevant)

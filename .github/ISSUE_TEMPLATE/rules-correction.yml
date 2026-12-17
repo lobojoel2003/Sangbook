@@ -1,0 +1,35 @@
+name: State rules correction
+description: A season date, requirement or form layout in a state's rules is wrong or out of date.
+title: "[rules] XX: "
+labels: [rules]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. State ginseng coordinators can also open a pull request editing `rules/states/XX.json` directly; see docs/state-coordinators.md.
+  - type: dropdown
+    id: state
+    attributes:
+      label: State
+      options: [AL, AR, GA, IA, IL, IN, KY, MD, MN, MO, NC, NY, OH, PA, TN, VA, VT, WI, WV]
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Which field, what Sangbook says now, and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the statute, administrative rule or agency page.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Are you with the state program?
+      options: ["Yes, I work for the state ginseng program", "No"]
