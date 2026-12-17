@@ -1,0 +1,220 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "IN",
+  "name": "Indiana",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Indiana Department of Natural Resources",
+    "program": "Division of Nature Preserves — Ginseng Program",
+    "url": "https://www.in.gov/dnr/nature-preserves/ginseng"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "312 IAC 19-1 (wild ginseng)",
+      "url": "https://www.in.gov/dnr/nature-preserves/files/A00190.PDF",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "IC 14-31-3 (ginseng)",
+      "url": "https://law.justia.com/codes/indiana/title-14/article-31/chapter-3/section-14-31-3-10/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Indiana DNR — Ginseng conservation",
+      "url": "https://secure.in.gov/dnr/nature-preserves/files/np-ginseng_conservation.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Indiana ginseng summary 2024–2025",
+      "url": "https://secure.in.gov/dnr/nature-preserves/files/np-ginseng-indiana-summary-2024-2025.pdf",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "One selling season, Sep 1 – Mar 31, with no green/dry split. Harvesters may not possess ginseng after Dec 31 without written DNR authorization; dealers may not possess uncertified ginseng after Mar 31."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "Digging without permission is theft. No digging on state property."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "At least three prongs and a flowering or fruiting stalk, or at least four rhizome internodes."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "harvest_state",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "True and complete records including the name and address of each person bought from or sold to. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Indiana Conservation Officer",
+    "deadline": "03-31",
+    "submission": "Dealers e-sign in the Ginseng Portal and Conservation Officers certify online.",
+    "notes": "Indiana ginseng may not leave the state without written DNR authorization."
+  },
+  "reporting": {
+    "annual_report_due": "04-30",
+    "annual_report_name": "Annual summary of ginseng bought and sold",
+    "portal": {
+      "name": "Indiana Ginseng Portal",
+      "url": "https://ginsengdealer.dnr.in.gov"
+    },
+    "notes": "List ginseng bought outside Indiana with the state of purchase. DNR says the portal's functions move to another system from the 2027 season."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_expires": "08-31",
+    "fee_note": "$100; apply Aug 1 – 30 through the portal."
+  },
+  "out_of_state": {
+    "origin_certificate_required": false,
+    "notes": "Report out-of-state purchases with the state of purchase."
+  },
+  "counties": [
+    "Adams",
+    "Allen",
+    "Bartholomew",
+    "Benton",
+    "Blackford",
+    "Boone",
+    "Brown",
+    "Carroll",
+    "Cass",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Crawford",
+    "Daviess",
+    "Dearborn",
+    "Decatur",
+    "DeKalb",
+    "Delaware",
+    "Dubois",
+    "Elkhart",
+    "Fayette",
+    "Floyd",
+    "Fountain",
+    "Franklin",
+    "Fulton",
+    "Gibson",
+    "Grant",
+    "Greene",
+    "Hamilton",
+    "Hancock",
+    "Harrison",
+    "Hendricks",
+    "Henry",
+    "Howard",
+    "Huntington",
+    "Jackson",
+    "Jasper",
+    "Jay",
+    "Jefferson",
+    "Jennings",
+    "Johnson",
+    "Knox",
+    "Kosciusko",
+    "LaGrange",
+    "Lake",
+    "LaPorte",
+    "Lawrence",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Martin",
+    "Miami",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Newton",
+    "Noble",
+    "Ohio",
+    "Orange",
+    "Owen",
+    "Parke",
+    "Perry",
+    "Pike",
+    "Porter",
+    "Posey",
+    "Pulaski",
+    "Putnam",
+    "Randolph",
+    "Ripley",
+    "Rush",
+    "Scott",
+    "Shelby",
+    "Spencer",
+    "St. Joseph",
+    "Starke",
+    "Steuben",
+    "Sullivan",
+    "Switzerland",
+    "Tippecanoe",
+    "Tipton",
+    "Union",
+    "Vanderburgh",
+    "Vermillion",
+    "Vigo",
+    "Wabash",
+    "Warren",
+    "Warrick",
+    "Washington",
+    "Wayne",
+    "Wells",
+    "White",
+    "Whitley"
+  ],
+  "notes": []
+}

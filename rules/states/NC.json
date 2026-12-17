@@ -1,0 +1,229 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "NC",
+  "name": "North Carolina",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "N.C. Department of Agriculture & Consumer Services",
+    "program": "Plant Conservation Program — Ginseng",
+    "url": "https://www.ncagr.gov/divisions/plant-industry/plant-protection/plant-conservation-program/ginseng"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "NCDA&CS — Ginseng",
+      "url": "https://www.ncagr.gov/divisions/plant-industry/plant-protection/plant-conservation-program/ginseng",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "02 NCAC 48F .0305 — Collection and sale of ginseng",
+      "url": "https://www.ncagr.gov/divisions/plant-industry/ncac-48f-.0305-collection-and-sale-ginseng/download",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "G.S. 106-202.19",
+      "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-202.19.html",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "NC ginseng dealer permit application",
+      "url": "https://www.ncagr.gov/divisions/plant-industry/north-carolina-ginseng-dealer-permit-application/download",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "NC Wildlife Resources Commission — Ginseng regulation",
+      "url": "https://www.ncwildlife.gov/enforcement/ginseng-regulation",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-31"
+      }
+    ]
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true,
+    "notes": "The state issues no harvest permits."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "permission_max_days": 180,
+    "state_land": "unknown",
+    "national_forest": "prohibited",
+    "notes": "Written, dated permission from the owner, valid no more than 180 days and carried while digging. Pisgah and Nantahala National Forests issue no permits until further notice."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "A five-year plant has three or more prongs, or four or more bud scars plus a bud. Plant seeds within 100 ft."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "harvest_county",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Department 'Record of Ginseng Purchases' form; copies sent monthly Sep – Mar, originals surrendered at export certification. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "NCDA&CS inspector",
+    "weight_receipt_after": "03-31",
+    "fee_note": "Free.",
+    "notes": "Roots held after Mar 31 need an end-of-season weight receipt, with a copy to the Department. Green certificates can be exchanged for dry."
+  },
+  "reporting": {
+    "annual_report_due": "04-30",
+    "annual_report_name": "Annual dealer report",
+    "periodic": "Copies of purchase records monthly, September – March."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_expires": "06-30",
+    "fee_note": "Resident unlimited $100; resident limited (≤100 lb) $50; nonresident $500. List any agents."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Alamance",
+    "Alexander",
+    "Alleghany",
+    "Anson",
+    "Ashe",
+    "Avery",
+    "Beaufort",
+    "Bertie",
+    "Bladen",
+    "Brunswick",
+    "Buncombe",
+    "Burke",
+    "Cabarrus",
+    "Caldwell",
+    "Camden",
+    "Carteret",
+    "Caswell",
+    "Catawba",
+    "Chatham",
+    "Cherokee",
+    "Chowan",
+    "Clay",
+    "Cleveland",
+    "Columbus",
+    "Craven",
+    "Cumberland",
+    "Currituck",
+    "Dare",
+    "Davidson",
+    "Davie",
+    "Duplin",
+    "Durham",
+    "Edgecombe",
+    "Forsyth",
+    "Franklin",
+    "Gaston",
+    "Gates",
+    "Graham",
+    "Granville",
+    "Greene",
+    "Guilford",
+    "Halifax",
+    "Harnett",
+    "Haywood",
+    "Henderson",
+    "Hertford",
+    "Hoke",
+    "Hyde",
+    "Iredell",
+    "Jackson",
+    "Johnston",
+    "Jones",
+    "Lee",
+    "Lenoir",
+    "Lincoln",
+    "Macon",
+    "Madison",
+    "Martin",
+    "McDowell",
+    "Mecklenburg",
+    "Mitchell",
+    "Montgomery",
+    "Moore",
+    "Nash",
+    "New Hanover",
+    "Northampton",
+    "Onslow",
+    "Orange",
+    "Pamlico",
+    "Pasquotank",
+    "Pender",
+    "Perquimans",
+    "Person",
+    "Pitt",
+    "Polk",
+    "Randolph",
+    "Richmond",
+    "Robeson",
+    "Rockingham",
+    "Rowan",
+    "Rutherford",
+    "Sampson",
+    "Scotland",
+    "Stanly",
+    "Stokes",
+    "Surry",
+    "Swain",
+    "Transylvania",
+    "Tyrrell",
+    "Union",
+    "Vance",
+    "Wake",
+    "Warren",
+    "Washington",
+    "Watauga",
+    "Wayne",
+    "Wilkes",
+    "Wilson",
+    "Yadkin",
+    "Yancey"
+  ],
+  "notes": []
+}

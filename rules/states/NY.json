@@ -1,0 +1,185 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "NY",
+  "name": "New York",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "New York State Department of Environmental Conservation",
+    "program": "American Ginseng Program",
+    "url": "https://dec.ny.gov/nature/animals-fish-plants/american-ginseng"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "6 NYCRR § 193.5 (ginseng harvest)",
+      "url": "https://www.law.cornell.edu/regulations/new-york/6-NYCRR-193.5",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "6 NYCRR § 193.6 (certification)",
+      "url": "https://www.law.cornell.edu/regulations/new-york/6-NYCRR-193.6",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "6 NYCRR § 193.7 (dealers)",
+      "url": "https://www.law.cornell.edu/regulations/new-york/6-NYCRR-193.7",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "NYSDEC — American ginseng",
+      "url": "https://dec.ny.gov/nature/animals-fish-plants/american-ginseng",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "11-30"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "12-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-16",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Green purchases or sales are prohibited Jan 1 – Aug 31; no buying or selling of dry roots Apr 1 – Sep 15 unless state-weighed and recorded by Mar 31."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "state_land": "prohibited",
+    "national_forest": "prohibited",
+    "notes": "Written landowner permission; no harvest on state lands or the Finger Lakes National Forest."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Replant berries immediately."
+  },
+  "records": {
+    "retention_years": 3,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "harvest_county",
+      "harvest_month",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Record number, purchase date, collector name, address and phone, collection date, wild or cultivated, county and town dug, weight in pounds and ounces."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": true,
+    "certified_by": "NYSDEC",
+    "weight_receipt_after": "03-31",
+    "notes": "DEC certifies before export, by appointment; unsold roots are weighed by DEC by Mar 31."
+  },
+  "reporting": {
+    "annual_report_due": "01-15",
+    "annual_report_name": "Annual dealer report"
+  },
+  "dealer": {
+    "license_required": true,
+    "license_label": "ginseng dealer permit",
+    "fee_note": "Permit required for resident dealers and nonresidents buying New York ginseng."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Albany",
+    "Allegany",
+    "Bronx",
+    "Broome",
+    "Cattaraugus",
+    "Cayuga",
+    "Chautauqua",
+    "Chemung",
+    "Chenango",
+    "Clinton",
+    "Columbia",
+    "Cortland",
+    "Delaware",
+    "Dutchess",
+    "Erie",
+    "Essex",
+    "Franklin",
+    "Fulton",
+    "Genesee",
+    "Greene",
+    "Hamilton",
+    "Herkimer",
+    "Jefferson",
+    "Kings",
+    "Lewis",
+    "Livingston",
+    "Madison",
+    "Monroe",
+    "Montgomery",
+    "Nassau",
+    "New York",
+    "Niagara",
+    "Oneida",
+    "Onondaga",
+    "Ontario",
+    "Orange",
+    "Orleans",
+    "Oswego",
+    "Otsego",
+    "Putnam",
+    "Queens",
+    "Rensselaer",
+    "Richmond",
+    "Rockland",
+    "Saratoga",
+    "Schenectady",
+    "Schoharie",
+    "Schuyler",
+    "Seneca",
+    "St. Lawrence",
+    "Steuben",
+    "Suffolk",
+    "Sullivan",
+    "Tioga",
+    "Tompkins",
+    "Ulster",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Westchester",
+    "Wyoming",
+    "Yates"
+  ],
+  "notes": []
+}

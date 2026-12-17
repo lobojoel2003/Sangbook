@@ -1,0 +1,237 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "MO",
+  "name": "Missouri",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Missouri Department of Conservation",
+    "program": "Wild Ginseng Program",
+    "url": "https://mdc.mo.gov/wild-ginseng-harvest-regulations"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "MDC — Wild ginseng harvest regulations",
+      "url": "https://mdc.mo.gov/wild-ginseng-harvest-regulations",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "3 CSR 10-10.810 (ginseng dealers)",
+      "url": "https://www.law.cornell.edu/regulations/missouri/3-CSR-10-10-810",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "3 CSR 10-4.113 (ginseng)",
+      "url": "https://www.law.cornell.edu/regulations/missouri/3-CSR-10-4.113",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Missouri Conservationist, July 2025",
+      "url": "https://mdc.mo.gov/magazines/missouri-conservationist/2025-07/brief",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-15"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-15"
+      }
+    ],
+    "notes": "Certified roots may be traded year-round. Roots held Mar 15 – Sep 1 or shipped out of state must be certified."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "ginseng harvester permit",
+    "photo_id_required": true,
+    "notes": "Required since Jul 1, 2025 ($20 resident / $150 nonresident). Landowners digging their own land are exempt but need a free Landowner Harvest Authorization number to sell."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "No harvest on MDC land."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Plant the seeds within 100 ft of the parent plant."
+  },
+  "records": {
+    "retention_years": 3,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "digger_license",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Record the other party's permit number and type, any landowner authorization number and certificate of origin number."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "MDC agent",
+    "weight_receipt_after": "03-15",
+    "fee_note": "$25 certification fee.",
+    "notes": "An MDC agent certifies roots before a dealer sells them."
+  },
+  "reporting": {
+    "periodic": "Quarterly reports within 15 days after each quarter; annual inventory report."
+  },
+  "dealer": {
+    "license_required": true,
+    "fee_note": "Dealer permit $100 resident / $300 nonresident (since Jul 1, 2025)."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Adair",
+    "Andrew",
+    "Atchison",
+    "Audrain",
+    "Barry",
+    "Barton",
+    "Bates",
+    "Benton",
+    "Bollinger",
+    "Boone",
+    "Buchanan",
+    "Butler",
+    "Caldwell",
+    "Callaway",
+    "Camden",
+    "Cape Girardeau",
+    "Carroll",
+    "Carter",
+    "Cass",
+    "Cedar",
+    "Chariton",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Cole",
+    "Cooper",
+    "Crawford",
+    "Dade",
+    "Dallas",
+    "Daviess",
+    "DeKalb",
+    "Dent",
+    "Douglas",
+    "Dunklin",
+    "Franklin",
+    "Gasconade",
+    "Gentry",
+    "Greene",
+    "Grundy",
+    "Harrison",
+    "Henry",
+    "Hickory",
+    "Holt",
+    "Howard",
+    "Howell",
+    "Iron",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Johnson",
+    "Knox",
+    "Laclede",
+    "Lafayette",
+    "Lawrence",
+    "Lewis",
+    "Lincoln",
+    "Linn",
+    "Livingston",
+    "Macon",
+    "Madison",
+    "Maries",
+    "Marion",
+    "McDonald",
+    "Mercer",
+    "Miller",
+    "Mississippi",
+    "Moniteau",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "New Madrid",
+    "Newton",
+    "Nodaway",
+    "Oregon",
+    "Osage",
+    "Ozark",
+    "Pemiscot",
+    "Perry",
+    "Pettis",
+    "Phelps",
+    "Pike",
+    "Platte",
+    "Polk",
+    "Pulaski",
+    "Putnam",
+    "Ralls",
+    "Randolph",
+    "Ray",
+    "Reynolds",
+    "Ripley",
+    "Saline",
+    "Schuyler",
+    "Scotland",
+    "Scott",
+    "Shannon",
+    "Shelby",
+    "St. Charles",
+    "St. Clair",
+    "St. Francois",
+    "St. Louis",
+    "St. Louis City",
+    "Ste. Genevieve",
+    "Stoddard",
+    "Stone",
+    "Sullivan",
+    "Taney",
+    "Texas",
+    "Vernon",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Worth",
+    "Wright"
+  ],
+  "notes": []
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "VT",
+  "name": "Vermont",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Vermont Agency of Agriculture, Food & Markets",
+    "program": "Ginseng Program",
+    "url": "https://agriculture.vermont.gov/public-health-agricultural-resource-management-division/plant-health-and-pest-management/ginseng"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "Vermont ginseng rule (20-031-006)",
+      "url": "https://regulations.justia.com/states/vermont/agency-20/sub-agency-031/chapter-006/section-20-031-006",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Ginseng Collector's Application Form",
+      "url": "https://agriculture.vermont.gov/sites/agriculture/files/documents/PHARM/Plant_Pest/Ginseng%20Collectors%20Application%20Form.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Vermont Ginseng Rule (2014)",
+      "url": "https://agriculture.vermont.gov/sites/agriculture/files/documents/PHARM/Plant_Pest/Ginseng%20Rule%202014.pdf",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "10-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "The collector permit is valid Sep 1 – Oct 31 (an older summary says Aug 20 – Oct 10). Dealer buying windows were not confirmed; Sep 1 – Mar 31 is assumed."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "ginseng collector's permit",
+    "photo_id_required": true,
+    "notes": "Required for commercial collection; $75 for three years."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "prohibited",
+    "notes": "State land and the Green Mountain National Forest are closed (secondary source)."
+  },
+  "plant": {
+    "min_age_years": 10,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Roots under 10 years old cannot be certified; 7–9 years is allowed from a collector's own land of 5+ contiguous acres or land in current use. Green roots need the neck and bud attached."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "digger_license",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Agency forms covering all commerce in ginseng. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Secretary of Agriculture",
+    "deadline": "03-31",
+    "notes": "Certification by Mar 31 of the following year (secondary source)."
+  },
+  "reporting": {},
+  "dealer": {
+    "license_required": true,
+    "license_label": "ginseng dealer's permit",
+    "license_expires": "03-31",
+    "fee_note": "Three-year permit, Apr 1 – Mar 31."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Addison",
+    "Bennington",
+    "Caledonia",
+    "Chittenden",
+    "Essex",
+    "Franklin",
+    "Grand Isle",
+    "Lamoille",
+    "Orange",
+    "Orleans",
+    "Rutland",
+    "Washington",
+    "Windham",
+    "Windsor"
+  ],
+  "notes": []
+}

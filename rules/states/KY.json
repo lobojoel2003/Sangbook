@@ -1,0 +1,259 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "KY",
+  "name": "Kentucky",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Kentucky Department of Agriculture",
+    "program": "KDA Ginseng Program",
+    "url": "https://www.kyagr.com/Content.aspx?PageId=410"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "302 KAR 45:010 — Ginseng",
+      "url": "https://apps.legislature.ky.gov/law/kar/titles/302/045/010/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "KDA Ginseng Dealer Guide",
+      "url": "https://www.kyagr.com/marketing/documents/GIN_DealerGuide.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "KDA Ginseng FAQ",
+      "url": "https://www.kyagr.com/Content.aspx?PageId=410",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "KDA Purchase Form Log",
+      "url": "https://www.kyagr.com/marketing/documents/GIN_PurchaseFormLog.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "KDA Ginseng Dealer Application",
+      "url": "https://www.kyagr.com/marketing/documents/GIN_GinsengDealerApplication.pdf",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-01"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-31"
+      }
+    ],
+    "notes": "All purchases must be completed before Mar 31. Uncertified ginseng not sold by Mar 31 of the year after harvest must be documented (for example weighed by KDA and given a weight receipt) and cannot be sold until the next selling period. Certified ginseng may be sold any time."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true,
+    "notes": "No digger permit. The seller signs the purchase form and must be able to state the date and location of harvest."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "prohibited",
+    "notes": "Permission is required (digging without it is trespass and theft). No harvest on state property, state parks or federal management areas. Written permission is recommended."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "No plants under five years old or with fewer than three five-leaf prongs. Plant the seeds within 50 ft of the parent plant; do not dig plants with green berries."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "ky-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{seq:05}",
+    "serial_source": "state_issued",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "photo_id_number",
+      "harvest_county",
+      "harvest_year",
+      "harvest_month",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date",
+      "digger_signature"
+    ],
+    "separate_green_and_dry_forms": true,
+    "notes": "KDA issues five-digit serial-numbered Ginseng Purchase Forms by dealer number, 25 per issue; forms cannot be transferred between dealers. Green and dry purchases go on separate forms. Complete the form in full in the seller's presence."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Scales marked 'Not Legal for Trade' are not acceptable, and most postal scales do not qualify."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": true,
+    "certified_by": "Kentucky Department of Agriculture",
+    "deadline": "04-15",
+    "weight_receipt_after": "03-31",
+    "fee_note": "A $2/lb fee appears in the regulation text; confirm with KDA.",
+    "submission": "File the American Ginseng Export Certificate with the purchase forms covering the weight being certified. Purchase forms are due to KDA by Apr 15 of the year after harvest.",
+    "notes": "Only a Kentucky-licensed dealer can certify. KDA publishes a wet-to-dry conversion chart and uses a standard 3:1 green-to-dry ratio."
+  },
+  "reporting": {
+    "annual_report_due": "04-15",
+    "annual_report_name": "Purchase form submission to KDA",
+    "notes": "No separate dealer annual report was found; the Apr 15 purchase-form submission appears to serve that role."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_expires": "08-31",
+    "fee_note": "$75 resident / $150 non-resident; license year Sep 1 – Aug 31."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true,
+    "keep_separate": true,
+    "notes": "Ginseng dug outside Kentucky and not certified by its state of origin shall not enter Kentucky (302 KAR 45:010 Section 8)."
+  },
+  "counties": [
+    "Adair",
+    "Allen",
+    "Anderson",
+    "Ballard",
+    "Barren",
+    "Bath",
+    "Bell",
+    "Boone",
+    "Bourbon",
+    "Boyd",
+    "Boyle",
+    "Bracken",
+    "Breathitt",
+    "Breckinridge",
+    "Bullitt",
+    "Butler",
+    "Caldwell",
+    "Calloway",
+    "Campbell",
+    "Carlisle",
+    "Carroll",
+    "Carter",
+    "Casey",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Crittenden",
+    "Cumberland",
+    "Daviess",
+    "Edmonson",
+    "Elliott",
+    "Estill",
+    "Fayette",
+    "Fleming",
+    "Floyd",
+    "Franklin",
+    "Fulton",
+    "Gallatin",
+    "Garrard",
+    "Grant",
+    "Graves",
+    "Grayson",
+    "Green",
+    "Greenup",
+    "Hancock",
+    "Hardin",
+    "Harlan",
+    "Harrison",
+    "Hart",
+    "Henderson",
+    "Henry",
+    "Hickman",
+    "Hopkins",
+    "Jackson",
+    "Jefferson",
+    "Jessamine",
+    "Johnson",
+    "Kenton",
+    "Knott",
+    "Knox",
+    "Larue",
+    "Laurel",
+    "Lawrence",
+    "Lee",
+    "Leslie",
+    "Letcher",
+    "Lewis",
+    "Lincoln",
+    "Livingston",
+    "Logan",
+    "Lyon",
+    "Madison",
+    "Magoffin",
+    "Marion",
+    "Marshall",
+    "Martin",
+    "Mason",
+    "McCracken",
+    "McCreary",
+    "McLean",
+    "Meade",
+    "Menifee",
+    "Mercer",
+    "Metcalfe",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Muhlenberg",
+    "Nelson",
+    "Nicholas",
+    "Ohio",
+    "Oldham",
+    "Owen",
+    "Owsley",
+    "Pendleton",
+    "Perry",
+    "Pike",
+    "Powell",
+    "Pulaski",
+    "Robertson",
+    "Rockcastle",
+    "Rowan",
+    "Russell",
+    "Scott",
+    "Shelby",
+    "Simpson",
+    "Spencer",
+    "Taylor",
+    "Todd",
+    "Trigg",
+    "Trimble",
+    "Union",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Whitley",
+    "Wolfe",
+    "Woodford"
+  ],
+  "notes": [
+    "Purchases from another dealer of uncertified ginseng need KDA's Dealer to Dealer Transaction Form."
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "PA",
+  "name": "Pennsylvania",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Pennsylvania Department of Conservation and Natural Resources",
+    "program": "Bureau of Forestry — Wild Plants",
+    "url": "https://www.pa.gov/agencies/dcnr/conservation/wild-plants/ginseng.html"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "DCNR — Ginseng",
+      "url": "https://www.pa.gov/agencies/dcnr/conservation/wild-plants/ginseng.html",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "17 Pa. Code § 45.65",
+      "url": "https://www.law.cornell.edu/regulations/pennsylvania/17-Pa-Code-SS-45-65",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "DCNR — Vulnerable Plant License",
+      "url": "https://www.pa.gov/services/dcnr/apply-for-a-vulnerable-plant-license.html",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "11-30"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Possessing green roots is illegal Apr 1 – Sep 1. Explicit dealer buying windows were not confirmed; Sep 1 – Mar 31 is assumed."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "Written permission from private landowners; state land is closed."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Mature plants with three or more leaves of five leaflets and red berries; plant seeds near the site."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "harvest_county",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Weight in pounds and ounces by county of harvest, green or dried, wild or cultivated, and state certificate numbers."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "DCNR",
+    "weight_receipt_after": "03-31",
+    "notes": "A Pennsylvania ginseng certificate is needed for each export shipment. Roots unsold on Mar 31 need a weigh slip; send a copy to DCNR by May 1."
+  },
+  "reporting": {
+    "notes": "Sources conflict: quarterly reports within 15 days of quarter end, or an annual report within 15 days of Jan 1. Confirm with DCNR."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_label": "Vulnerable Plant Commercial License",
+    "fee_note": "$50 annual."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Adams",
+    "Allegheny",
+    "Armstrong",
+    "Beaver",
+    "Bedford",
+    "Berks",
+    "Blair",
+    "Bradford",
+    "Bucks",
+    "Butler",
+    "Cambria",
+    "Cameron",
+    "Carbon",
+    "Centre",
+    "Chester",
+    "Clarion",
+    "Clearfield",
+    "Clinton",
+    "Columbia",
+    "Crawford",
+    "Cumberland",
+    "Dauphin",
+    "Delaware",
+    "Elk",
+    "Erie",
+    "Fayette",
+    "Forest",
+    "Franklin",
+    "Fulton",
+    "Greene",
+    "Huntingdon",
+    "Indiana",
+    "Jefferson",
+    "Juniata",
+    "Lackawanna",
+    "Lancaster",
+    "Lawrence",
+    "Lebanon",
+    "Lehigh",
+    "Luzerne",
+    "Lycoming",
+    "McKean",
+    "Mercer",
+    "Mifflin",
+    "Monroe",
+    "Montgomery",
+    "Montour",
+    "Northampton",
+    "Northumberland",
+    "Perry",
+    "Philadelphia",
+    "Pike",
+    "Potter",
+    "Schuylkill",
+    "Snyder",
+    "Somerset",
+    "Sullivan",
+    "Susquehanna",
+    "Tioga",
+    "Union",
+    "Venango",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Westmoreland",
+    "Wyoming",
+    "York"
+  ],
+  "notes": []
+}

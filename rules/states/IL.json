@@ -1,0 +1,232 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "IL",
+  "name": "Illinois",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Illinois Department of Natural Resources",
+    "program": "Ginseng Program",
+    "url": "https://dnr.illinois.gov/hunting/ginsengregulations.html"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "17 Ill. Adm. Code 1580 (ginseng harvesting)",
+      "url": "https://ilga.gov/agencies/JCAR/EntirePart?titlepart=01701580",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "525 ILCS 20 — Ginseng Harvesting Act",
+      "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1737&ChapterID=44",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "IDNR — Ginseng regulations",
+      "url": "https://dnr.illinois.gov/hunting/ginsengregulations.html",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Public Act 104-0785",
+      "url": "https://ilga.gov/Legislation/PublicActs/View/104-0785",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "sat>=09-01",
+      "end": "11-01"
+    },
+    "season_start": "09-01",
+    "green_purchase": [
+      {
+        "start": "sat>=09-01+14",
+        "end": "03-01"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "sat>=09-01+14",
+        "end": "03-01"
+      }
+    ],
+    "notes": "Harvest opens the first Saturday in September. Dealers may buy wild roots from two weeks after the season opens through Mar 1; harvesters must sell by Mar 1."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "ginseng harvest license",
+    "photo_id_required": true,
+    "notes": "Harvest license valid Apr 1 – Mar 31."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "unknown",
+    "national_forest": "unknown",
+    "notes": "Owner consent is required (525 ILCS 20/4)."
+  },
+  "plant": {
+    "min_age_years": 10,
+    "min_prongs": 4,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "IDNR guidance: plants 10 years or older (four-leaf); plant all seeds near the parent plant."
+  },
+  "records": {
+    "retention_years": 3,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "digger_license",
+      "harvest_county",
+      "harvest_state",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Also record any prior certification of the roots."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Illinois DNR",
+    "deadline": "04-01",
+    "notes": "DNR certifies and seals roots by Apr 1; uncertified wild roots are unlawful from Apr 2 until the next buying season."
+  },
+  "reporting": {
+    "annual_report_due": "05-01",
+    "annual_report_name": "Annual dealer report",
+    "periodic": "Copies of purchase records each month with purchases, due the last business day of the month."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_expires": "03-31",
+    "fee_note": "$50 resident / $100 nonresident; Apr 1 – Mar 31; one license per buyer per location."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Adams",
+    "Alexander",
+    "Bond",
+    "Boone",
+    "Brown",
+    "Bureau",
+    "Calhoun",
+    "Carroll",
+    "Cass",
+    "Champaign",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Coles",
+    "Cook",
+    "Crawford",
+    "Cumberland",
+    "De Witt",
+    "DeKalb",
+    "Douglas",
+    "DuPage",
+    "Edgar",
+    "Edwards",
+    "Effingham",
+    "Fayette",
+    "Ford",
+    "Franklin",
+    "Fulton",
+    "Gallatin",
+    "Greene",
+    "Grundy",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Henderson",
+    "Henry",
+    "Iroquois",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Jersey",
+    "Jo Daviess",
+    "Johnson",
+    "Kane",
+    "Kankakee",
+    "Kendall",
+    "Knox",
+    "Lake",
+    "LaSalle",
+    "Lawrence",
+    "Lee",
+    "Livingston",
+    "Logan",
+    "Macon",
+    "Macoupin",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Mason",
+    "Massac",
+    "McDonough",
+    "McHenry",
+    "McLean",
+    "Menard",
+    "Mercer",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Moultrie",
+    "Ogle",
+    "Peoria",
+    "Perry",
+    "Piatt",
+    "Pike",
+    "Pope",
+    "Pulaski",
+    "Putnam",
+    "Randolph",
+    "Richland",
+    "Rock Island",
+    "Saline",
+    "Sangamon",
+    "Schuyler",
+    "Scott",
+    "Shelby",
+    "St. Clair",
+    "Stark",
+    "Stephenson",
+    "Tazewell",
+    "Union",
+    "Vermilion",
+    "Wabash",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "White",
+    "Whiteside",
+    "Will",
+    "Williamson",
+    "Winnebago",
+    "Woodford"
+  ],
+  "notes": [
+    "Public Act 104-0785 amends the Ginseng Harvesting Act from Jan 1, 2027; review these rules then."
+  ]
+}

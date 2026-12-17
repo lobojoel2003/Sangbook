@@ -1,0 +1,12 @@
+Sangbook state rules and form layouts
+Copyright 2026 Joel Stain Lobo and Sangbook contributors
+
+The files in this directory (state rules, form layouts and their JSON
+Schemas) are licensed under the Apache License, Version 2.0 (see LICENSE),
+separately from the Sangbook application, which is licensed under the
+GNU General Public License v3.0 or later.
+
+The rules summarise public statutes, administrative code and state agency
+guidance. Each state file lists its sources. They are not legal advice and
+are not issued by any state agency unless the file's verification status is
+"verified".

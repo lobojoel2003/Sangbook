@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "OH",
+  "name": "Ohio",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Ohio Department of Natural Resources",
+    "program": "Division of Wildlife — Ginseng",
+    "url": "https://ohiodnr.gov"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "OAC 1501:31-40 (ginseng)",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-1501:31-40",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "OAC 1501:31-40-01",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-40-01",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "OAC 1501:31-40-02 (eff. 6/30/2025)",
+      "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/1501/31/40/1501$31-40-02_20250630.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "OAC 1501:31-40-03",
+      "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-40-03",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-16",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Uncertified green ginseng may not be bought or possessed Apr 1 – Aug 31; uncertified dry ginseng Apr 1 – Sep 15."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true,
+    "notes": "Dealers verify each seller with a state ID or driver's license (rule effective Jun 30, 2025)."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "Written permission, carried while harvesting and shown on request."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Replant seeds at the collection site immediately."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "photo_id_number",
+      "harvest_county",
+      "harvest_year",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Legible English records: seller name and address, dealer permit number, pounds and ounces green or dry by Ohio county (wild and cultivated separate), harvest year, transaction date. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "ODNR Division of Wildlife",
+    "deadline": "03-31",
+    "weight_receipt_after": "03-31",
+    "fee_note": "$3/lb.",
+    "notes": "Certify before export. Uncertified stock is weight-receipted."
+  },
+  "reporting": {},
+  "dealer": {
+    "license_required": true,
+    "license_label": "ginseng dealer registration permit",
+    "license_expires": "08-31"
+  },
+  "out_of_state": {
+    "origin_certificate_required": true,
+    "keep_separate": true,
+    "notes": "Keep Ohio roots separate from out-of-state roots."
+  },
+  "counties": [
+    "Adams",
+    "Allen",
+    "Ashland",
+    "Ashtabula",
+    "Athens",
+    "Auglaize",
+    "Belmont",
+    "Brown",
+    "Butler",
+    "Carroll",
+    "Champaign",
+    "Clark",
+    "Clermont",
+    "Clinton",
+    "Columbiana",
+    "Coshocton",
+    "Crawford",
+    "Cuyahoga",
+    "Darke",
+    "Defiance",
+    "Delaware",
+    "Erie",
+    "Fairfield",
+    "Fayette",
+    "Franklin",
+    "Fulton",
+    "Gallia",
+    "Geauga",
+    "Greene",
+    "Guernsey",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Harrison",
+    "Henry",
+    "Highland",
+    "Hocking",
+    "Holmes",
+    "Huron",
+    "Jackson",
+    "Jefferson",
+    "Knox",
+    "Lake",
+    "Lawrence",
+    "Licking",
+    "Logan",
+    "Lorain",
+    "Lucas",
+    "Madison",
+    "Mahoning",
+    "Marion",
+    "Medina",
+    "Meigs",
+    "Mercer",
+    "Miami",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Morrow",
+    "Muskingum",
+    "Noble",
+    "Ottawa",
+    "Paulding",
+    "Perry",
+    "Pickaway",
+    "Pike",
+    "Portage",
+    "Preble",
+    "Putnam",
+    "Richland",
+    "Ross",
+    "Sandusky",
+    "Scioto",
+    "Seneca",
+    "Shelby",
+    "Stark",
+    "Summit",
+    "Trumbull",
+    "Tuscarawas",
+    "Union",
+    "Van Wert",
+    "Vinton",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Williams",
+    "Wood",
+    "Wyandot"
+  ],
+  "notes": []
+}

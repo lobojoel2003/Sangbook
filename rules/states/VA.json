@@ -1,0 +1,250 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "VA",
+  "name": "Virginia",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Virginia Department of Agriculture and Consumer Services",
+    "program": "Office of Plant Industry Services — Ginseng",
+    "url": "https://www.vdacs.virginia.gov/plant-industry-services-ginseng.shtml"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "2VAC5-321 — Rules governing the harvest of wild ginseng",
+      "url": "https://law.lis.virginia.gov/admincodeexpand/title2/agency5/chapter321/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "2VAC5-321-40 (buying and selling)",
+      "url": "https://law.lis.virginia.gov/admincode/title2/agency5/chapter321/section40/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Code of Virginia § 3.2-1008",
+      "url": "https://law.lis.virginia.gov/vacode/title3.2/chapter10/section3.2-1008/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "VDACS — Ginseng",
+      "url": "https://www.vdacs.virginia.gov/plant-industry-services-ginseng.shtml",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "01-14"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Uncertified green roots Sep 1 – Jan 14; uncertified dry roots Sep 15 – Mar 31; certified roots any time."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "unknown",
+    "national_forest": "prohibited",
+    "notes": "George Washington and Jefferson National Forests and most public lands are closed."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Five or more years old with four or more stem scars and three or more prongs; plant the seeds at the site when harvesting."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "harvest_county",
+      "harvest_year",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Purchases, quantity, wild or cultivated, county of origin and seller name; export certification also needs the harvest year. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "VDACS",
+    "notes": "Shipments of 8 oz or more a year must be certified."
+  },
+  "reporting": {},
+  "dealer": {
+    "license_required": true,
+    "license_expires": "12-31",
+    "fee_note": "$10 per location, calendar year; $15 late fee."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Accomack",
+    "Albemarle",
+    "Alexandria City",
+    "Alleghany",
+    "Amelia",
+    "Amherst",
+    "Appomattox",
+    "Arlington",
+    "Augusta",
+    "Bath",
+    "Bedford",
+    "Bland",
+    "Botetourt",
+    "Bristol City",
+    "Brunswick",
+    "Buchanan",
+    "Buckingham",
+    "Buena Vista City",
+    "Campbell",
+    "Caroline",
+    "Carroll",
+    "Charles City",
+    "Charlotte",
+    "Charlottesville City",
+    "Chesapeake City",
+    "Chesterfield",
+    "Clarke",
+    "Colonial Heights City",
+    "Covington City",
+    "Craig",
+    "Culpeper",
+    "Cumberland",
+    "Danville City",
+    "Dickenson",
+    "Dinwiddie",
+    "Emporia City",
+    "Essex",
+    "Fairfax",
+    "Fairfax City",
+    "Falls Church City",
+    "Fauquier",
+    "Floyd",
+    "Fluvanna",
+    "Franklin",
+    "Franklin City",
+    "Frederick",
+    "Fredericksburg City",
+    "Galax City",
+    "Giles",
+    "Gloucester",
+    "Goochland",
+    "Grayson",
+    "Greene",
+    "Greensville",
+    "Halifax",
+    "Hampton City",
+    "Hanover",
+    "Harrisonburg City",
+    "Henrico",
+    "Henry",
+    "Highland",
+    "Hopewell City",
+    "Isle of Wight",
+    "James City",
+    "King and Queen",
+    "King George",
+    "King William",
+    "Lancaster",
+    "Lee",
+    "Lexington City",
+    "Loudoun",
+    "Louisa",
+    "Lunenburg",
+    "Lynchburg City",
+    "Madison",
+    "Manassas City",
+    "Manassas Park City",
+    "Martinsville City",
+    "Mathews",
+    "Mecklenburg",
+    "Middlesex",
+    "Montgomery",
+    "Nelson",
+    "New Kent",
+    "Newport News City",
+    "Norfolk City",
+    "Northampton",
+    "Northumberland",
+    "Norton City",
+    "Nottoway",
+    "Orange",
+    "Page",
+    "Patrick",
+    "Petersburg City",
+    "Pittsylvania",
+    "Poquoson City",
+    "Portsmouth City",
+    "Powhatan",
+    "Prince Edward",
+    "Prince George",
+    "Prince William",
+    "Pulaski",
+    "Radford City",
+    "Rappahannock",
+    "Richmond",
+    "Richmond City",
+    "Roanoke",
+    "Roanoke City",
+    "Rockbridge",
+    "Rockingham",
+    "Russell",
+    "Salem City",
+    "Scott",
+    "Shenandoah",
+    "Smyth",
+    "Southampton",
+    "Spotsylvania",
+    "Stafford",
+    "Staunton City",
+    "Suffolk City",
+    "Surry",
+    "Sussex",
+    "Tazewell",
+    "Virginia Beach City",
+    "Warren",
+    "Washington",
+    "Waynesboro City",
+    "Westmoreland",
+    "Williamsburg City",
+    "Winchester City",
+    "Wise",
+    "Wythe",
+    "York"
+  ],
+  "notes": []
+}

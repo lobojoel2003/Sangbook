@@ -1,0 +1,205 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "MN",
+  "name": "Minnesota",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Minnesota Department of Natural Resources",
+    "program": "Ginseng Program",
+    "url": "https://www.dnr.state.mn.us/regulations/ginseng/index.html"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "Minn. R. ch. 6282 (ginseng)",
+      "url": "https://www.revisor.mn.gov/rules/6282/full",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Minnesota DNR — Ginseng regulations",
+      "url": "https://www.dnr.state.mn.us/regulations/ginseng/index.html",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Instructions for completing Minnesota ginseng forms (2024)",
+      "url": "https://files.dnr.state.mn.us/eco/mcbs/instructions-for-completing-minnesota-ginseng-forms-08-21-2024.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Minn. Stat. § 84.091",
+      "url": "https://www.revisor.mn.gov/statutes/cite/84.091",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "12-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Green roots may be sold, bought or possessed only during the open season. A dry buying window was not confirmed; Sep 1 – Mar 31 is assumed."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "permit",
+    "national_forest": "unknown",
+    "notes": "Permits are needed on state forests and WMAs; state parks and SNAs are closed."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "At least three prongs of five leaflets; replant seeds at the site; DNR advises waiting for red berries."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "root_type",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Record each transaction within 48 hours. Retention not confirmed; 5 years used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.3,
+    "appointment_required": false,
+    "certified_by": "Minnesota DNR conservation officer",
+    "notes": "Roots are inspected and labelled before leaving the state. DNR form instructions convert green weight to dry by multiplying by 0.303."
+  },
+  "reporting": {
+    "annual_report_due": "03-15",
+    "annual_report_name": "Annual dealer report (prior license year)"
+  },
+  "dealer": {
+    "license_required": true,
+    "fee_note": "Annual; Minnesota residents only."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Aitkin",
+    "Anoka",
+    "Becker",
+    "Beltrami",
+    "Benton",
+    "Big Stone",
+    "Blue Earth",
+    "Brown",
+    "Carlton",
+    "Carver",
+    "Cass",
+    "Chippewa",
+    "Chisago",
+    "Clay",
+    "Clearwater",
+    "Cook",
+    "Cottonwood",
+    "Crow Wing",
+    "Dakota",
+    "Dodge",
+    "Douglas",
+    "Faribault",
+    "Fillmore",
+    "Freeborn",
+    "Goodhue",
+    "Grant",
+    "Hennepin",
+    "Houston",
+    "Hubbard",
+    "Isanti",
+    "Itasca",
+    "Jackson",
+    "Kanabec",
+    "Kandiyohi",
+    "Kittson",
+    "Koochiching",
+    "Lac qui Parle",
+    "Lake",
+    "Lake of the Woods",
+    "Le Sueur",
+    "Lincoln",
+    "Lyon",
+    "Mahnomen",
+    "Marshall",
+    "Martin",
+    "McLeod",
+    "Meeker",
+    "Mille Lacs",
+    "Morrison",
+    "Mower",
+    "Murray",
+    "Nicollet",
+    "Nobles",
+    "Norman",
+    "Olmsted",
+    "Otter Tail",
+    "Pennington",
+    "Pine",
+    "Pipestone",
+    "Polk",
+    "Pope",
+    "Ramsey",
+    "Red Lake",
+    "Redwood",
+    "Renville",
+    "Rice",
+    "Rock",
+    "Roseau",
+    "Scott",
+    "Sherburne",
+    "Sibley",
+    "St. Louis",
+    "Stearns",
+    "Steele",
+    "Stevens",
+    "Swift",
+    "Todd",
+    "Traverse",
+    "Wabasha",
+    "Wadena",
+    "Waseca",
+    "Washington",
+    "Watonwan",
+    "Wilkin",
+    "Winona",
+    "Wright",
+    "Yellow Medicine"
+  ],
+  "notes": []
+}

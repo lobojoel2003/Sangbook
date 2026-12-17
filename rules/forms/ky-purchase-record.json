@@ -1,0 +1,541 @@
+{
+  "$schema": "../schema/form-layout.schema.json",
+  "id": "ky-purchase-record",
+  "version": "2026.12.0",
+  "title": "Kentucky Ginseng Purchase Form",
+  "kind": "purchase_record",
+  "page": {
+    "size": "letter"
+  },
+  "copies": [
+    "Dealer copy",
+    "KDA copy",
+    "Seller copy"
+  ],
+  "notes": "Carries the fields 302 KAR 45:010 and the KDA dealer guide list for a Ginseng Purchase Form. Use the five-digit form numbers KDA issued you (Settings → Forms). Green and dry purchases go on separate forms. Coordinates can be adjusted to line up with KDA stock.",
+  "elements": [
+    {
+      "type": "text",
+      "x": 15.0,
+      "y": 19,
+      "text": "GINSENG PURCHASE FORM",
+      "size": 17,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "value",
+      "x": 15.0,
+      "y": 25.5,
+      "bind": "form.subtitle",
+      "size": 9
+    },
+    {
+      "type": "text",
+      "x": 200.9,
+      "y": 13,
+      "text": "{copy}",
+      "size": 8.5,
+      "bold": true,
+      "align": "right",
+      "color": "#b82a25"
+    },
+    {
+      "type": "text",
+      "x": 200.9,
+      "y": 19.5,
+      "text": "FORM NO.",
+      "size": 7,
+      "align": "right",
+      "color": "#66706b"
+    },
+    {
+      "type": "value",
+      "x": 200.9,
+      "y": 26,
+      "bind": "purchase.serial",
+      "size": 15,
+      "bold": true,
+      "align": "right"
+    },
+    {
+      "type": "line",
+      "x1": 15.0,
+      "y1": 30,
+      "x2": 200.9,
+      "y2": 30,
+      "width": 1.4,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 32.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 37,
+      "text": "DEALER",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 45,
+      "w": 95,
+      "label": "Dealer (as licensed)",
+      "bind": "dealer.business_name",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 115.0,
+      "y": 45,
+      "w": 40,
+      "label": "KDA dealer no.",
+      "bind": "dealer.license_no",
+      "size": 10,
+      "mono": true
+    },
+    {
+      "type": "field",
+      "x": 160.0,
+      "y": 45,
+      "w": 40.900000000000006,
+      "label": "Date purchased",
+      "bind": "purchase.purchased_at",
+      "size": 10,
+      "format": "date"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 54,
+      "w": 185.9,
+      "label": "Dealer address",
+      "bind": "dealer.address",
+      "size": 10
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 58.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 63,
+      "text": "SELLER",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 71,
+      "w": 120,
+      "label": "Seller's printed name",
+      "bind": "digger.full_name",
+      "size": 11
+    },
+    {
+      "type": "field",
+      "x": 140.0,
+      "y": 71,
+      "w": 60.900000000000006,
+      "label": "Month purchased",
+      "bind": "purchase.purchased_at",
+      "size": 10,
+      "format": "month"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 80,
+      "w": 185.9,
+      "label": "Seller's address",
+      "bind": "digger.address",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 89,
+      "w": 50,
+      "label": "Government photo ID",
+      "bind": "digger.id_type_label",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 70.0,
+      "y": 89,
+      "w": 65,
+      "label": "Photo ID number",
+      "bind": "digger.id_number",
+      "size": 10,
+      "mono": true
+    },
+    {
+      "type": "field",
+      "x": 140.0,
+      "y": 89,
+      "w": 60.900000000000006,
+      "label": "Issuing state / expires",
+      "bind": "digger.id_state_expires",
+      "size": 10
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 93.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 98,
+      "text": "GINSENG",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 106,
+      "w": 50,
+      "label": "County harvested",
+      "bind": "purchase.harvest_county",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 70.0,
+      "y": 106,
+      "w": 30,
+      "label": "State",
+      "bind": "purchase.harvest_state",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 105.0,
+      "y": 106,
+      "w": 30,
+      "label": "Harvest year",
+      "bind": "purchase.harvest_year",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 140.0,
+      "y": 106,
+      "w": 60.900000000000006,
+      "label": "Month harvested",
+      "bind": "purchase.harvest_month_name",
+      "size": 10
+    },
+    {
+      "type": "text",
+      "x": 15.0,
+      "y": 113.5,
+      "text": "GREEN OR DRY (separate forms)",
+      "size": 6.5,
+      "color": "#66706b"
+    },
+    {
+      "type": "checkbox",
+      "x": 15.0,
+      "y": 115,
+      "label": "Green",
+      "bind": "purchase.condition",
+      "equals": "green"
+    },
+    {
+      "type": "checkbox",
+      "x": 40.0,
+      "y": 115,
+      "label": "Dry",
+      "bind": "purchase.condition",
+      "equals": "dry"
+    },
+    {
+      "type": "text",
+      "x": 75.0,
+      "y": 113.5,
+      "text": "TYPE",
+      "size": 6.5,
+      "color": "#66706b"
+    },
+    {
+      "type": "checkbox",
+      "x": 75.0,
+      "y": 115,
+      "label": "Wild",
+      "bind": "purchase.root_type",
+      "equals": "wild"
+    },
+    {
+      "type": "checkbox",
+      "x": 95.0,
+      "y": 115,
+      "label": "Wild-simulated",
+      "bind": "purchase.root_type",
+      "equals": "wild_simulated"
+    },
+    {
+      "type": "checkbox",
+      "x": 128.0,
+      "y": 115,
+      "label": "Woodsgrown",
+      "bind": "purchase.root_type",
+      "equals": "woodsgrown"
+    },
+    {
+      "type": "checkbox",
+      "x": 157.0,
+      "y": 115,
+      "label": "Cultivated",
+      "bind": "purchase.root_type",
+      "equals": "cultivated"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 129,
+      "w": 42,
+      "label": "Weight (lb)",
+      "bind": "purchase.weight_mg",
+      "size": 13,
+      "format": "lb"
+    },
+    {
+      "type": "field",
+      "x": 62.0,
+      "y": 129,
+      "w": 38,
+      "label": "Weight (lb-oz)",
+      "bind": "purchase.weight_mg",
+      "size": 10,
+      "format": "lb_oz"
+    },
+    {
+      "type": "field",
+      "x": 105.0,
+      "y": 129,
+      "w": 30,
+      "label": "Weight (g)",
+      "bind": "purchase.weight_mg",
+      "size": 10,
+      "format": "grams"
+    },
+    {
+      "type": "field",
+      "x": 140.0,
+      "y": 129,
+      "w": 60.900000000000006,
+      "label": "Legal-for-trade scale",
+      "bind": "purchase.weight_source_label",
+      "size": 8
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 138,
+      "w": 42,
+      "label": "Price per lb",
+      "bind": "purchase.price_per_lb_cents",
+      "size": 10,
+      "format": "money"
+    },
+    {
+      "type": "field",
+      "x": 62.0,
+      "y": 138,
+      "w": 38,
+      "label": "Total paid",
+      "bind": "purchase.total_cents",
+      "size": 12,
+      "format": "money"
+    },
+    {
+      "type": "field",
+      "x": 105.0,
+      "y": 138,
+      "w": 95.9,
+      "label": "Landowner permission",
+      "bind": "purchase.permission_summary",
+      "size": 8
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 142.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 147,
+      "text": "SELLER'S STATEMENT",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 153,
+      "w": 185.9,
+      "size": 7.5,
+      "bind": "form.attestation"
+    },
+    {
+      "type": "checkbox",
+      "x": 15.0,
+      "y": 163,
+      "label": "Seller confirmed the statement above",
+      "bind": "purchase.attested",
+      "equals": "true"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 175,
+      "w": 185.9,
+      "label": "Notes",
+      "bind": "purchase.notes_and_overrides",
+      "size": 8
+    },
+    {
+      "type": "signature",
+      "x": 15.0,
+      "y": 196,
+      "w": 88,
+      "label": "Seller's signature or mark"
+    },
+    {
+      "type": "signature",
+      "x": 112.9,
+      "y": 196,
+      "w": 88,
+      "label": "Dealer's signature"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 205,
+      "w": 185.9,
+      "size": 7,
+      "text": "Complete this form in full in the seller's presence. Keep the dealer copy for five years. Purchase forms covering ginseng to be certified are filed with KDA (by Apr 15 of the year after harvest)."
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 222,
+      "w": 185.9,
+      "h": 26,
+      "line": 0.4,
+      "fill": "#f6f7f5"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 226,
+      "text": "PURCHASE FORM LOG",
+      "size": 6.5,
+      "bold": true,
+      "color": "#66706b"
+    },
+    {
+      "type": "field",
+      "x": 17.0,
+      "y": 234,
+      "w": 60,
+      "label": "Certification batch",
+      "bind": "purchase.batch_number",
+      "size": 8
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 243,
+      "text": "Certified on ______________   Export certificate no. ______________________   Dealer-to-dealer sale __________",
+      "size": 8,
+      "color": "#66706b"
+    },
+    {
+      "type": "line",
+      "x1": 15.0,
+      "y1": 252,
+      "x2": 200.9,
+      "y2": 252,
+      "width": 0.4,
+      "color": "#c0c7c2"
+    },
+    {
+      "type": "qr",
+      "x": 176.9,
+      "y": 254,
+      "size": 22,
+      "bind": "purchase.qr"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 260,
+      "w": 45,
+      "label": "Verification code",
+      "bind": "purchase.verification_code",
+      "size": 10,
+      "mono": true
+    },
+    {
+      "type": "field",
+      "x": 65.0,
+      "y": 260,
+      "w": 45,
+      "label": "Rules version",
+      "bind": "form.rules_version",
+      "size": 8
+    },
+    {
+      "type": "field",
+      "x": 115.0,
+      "y": 260,
+      "w": 55,
+      "label": "Recorded",
+      "bind": "purchase.created_at",
+      "size": 8,
+      "format": "date"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 268,
+      "w": 150,
+      "size": 6.5,
+      "bind": "form.footer"
+    }
+  ],
+  "state": "KY"
+}

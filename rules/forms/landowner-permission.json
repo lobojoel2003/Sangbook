@@ -1,0 +1,268 @@
+{
+  "$schema": "../schema/form-layout.schema.json",
+  "id": "landowner-permission",
+  "version": "2026.12.0",
+  "title": "Landowner Permission to Harvest Ginseng",
+  "kind": "landowner_permission",
+  "page": {
+    "size": "letter"
+  },
+  "copies": [
+    "Landowner copy",
+    "Harvester copy"
+  ],
+  "notes": "A plain-language permission slip. It can be printed blank or filled from a permission on the digger's profile. States that require written permission may have their own wording; check before relying on it.",
+  "elements": [
+    {
+      "type": "text",
+      "x": 15.0,
+      "y": 19,
+      "text": "LANDOWNER PERMISSION TO HARVEST GINSENG",
+      "size": 16,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "value",
+      "x": 15.0,
+      "y": 25.5,
+      "bind": "form.subtitle",
+      "size": 9
+    },
+    {
+      "type": "text",
+      "x": 200.9,
+      "y": 13,
+      "text": "{copy}",
+      "size": 8.5,
+      "bold": true,
+      "align": "right",
+      "color": "#b82a25"
+    },
+    {
+      "type": "line",
+      "x1": 15.0,
+      "y1": 30,
+      "x2": 200.9,
+      "y2": 30,
+      "width": 1.4,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 38,
+      "w": 185.9,
+      "size": 9,
+      "bind": "form.permission_statement"
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 55.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 60,
+      "text": "LANDOWNER",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 68,
+      "w": 110,
+      "label": "Landowner or authorized agent",
+      "bind": "permission.landowner_name",
+      "size": 11
+    },
+    {
+      "type": "field",
+      "x": 130.0,
+      "y": 68,
+      "w": 70.9,
+      "label": "Phone",
+      "bind": "permission.landowner_phone",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 77,
+      "w": 185.9,
+      "label": "Property (address, road, parcel or description)",
+      "bind": "permission.property",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 86,
+      "w": 90,
+      "label": "County",
+      "bind": "permission.county",
+      "size": 10
+    },
+    {
+      "type": "field",
+      "x": 110.0,
+      "y": 86,
+      "w": 30,
+      "label": "State",
+      "bind": "permission.state",
+      "size": 10
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 90.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 95,
+      "text": "HARVESTER",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 103,
+      "w": 110,
+      "label": "Harvester's full name",
+      "bind": "digger.full_name",
+      "size": 11
+    },
+    {
+      "type": "field",
+      "x": 130.0,
+      "y": 103,
+      "w": 70.9,
+      "label": "Photo ID number",
+      "bind": "digger.id_number",
+      "size": 10,
+      "mono": true
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 112,
+      "w": 185.9,
+      "label": "Harvester's address",
+      "bind": "digger.address",
+      "size": 10
+    },
+    {
+      "type": "box",
+      "x": 15.0,
+      "y": 116.4,
+      "w": 185.9,
+      "h": 6.2,
+      "line": 0,
+      "fill": "#e8efe9"
+    },
+    {
+      "type": "text",
+      "x": 17.0,
+      "y": 121,
+      "text": "PERMISSION",
+      "size": 8.5,
+      "bold": true,
+      "color": "#1b4d39"
+    },
+    {
+      "type": "field",
+      "x": 15.0,
+      "y": 129,
+      "w": 60,
+      "label": "Valid from",
+      "bind": "permission.valid_from",
+      "size": 10,
+      "format": "date"
+    },
+    {
+      "type": "field",
+      "x": 80.0,
+      "y": 129,
+      "w": 60,
+      "label": "Valid until",
+      "bind": "permission.valid_to",
+      "size": 10,
+      "format": "date"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 137,
+      "w": 185.9,
+      "size": 8,
+      "bind": "form.permission_limits"
+    },
+    {
+      "type": "signature",
+      "x": 15.0,
+      "y": 168,
+      "w": 88,
+      "label": "Landowner's signature"
+    },
+    {
+      "type": "signature",
+      "x": 112.9,
+      "y": 168,
+      "w": 88,
+      "label": "Date"
+    },
+    {
+      "type": "signature",
+      "x": 15.0,
+      "y": 186,
+      "w": 88,
+      "label": "Harvester's signature"
+    },
+    {
+      "type": "signature",
+      "x": 112.9,
+      "y": 186,
+      "w": 88,
+      "label": "Date"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 200,
+      "w": 185.9,
+      "size": 7.5,
+      "text": "The harvester should carry this permission while digging and show it on request. The landowner may revoke it at any time. Wild American ginseng is protected under CITES Appendix II; roots must be certified by the state before they leave it."
+    },
+    {
+      "type": "line",
+      "x1": 15.0,
+      "y1": 252,
+      "x2": 200.9,
+      "y2": 252,
+      "width": 0.4,
+      "color": "#c0c7c2"
+    },
+    {
+      "type": "paragraph",
+      "x": 15.0,
+      "y": 258,
+      "w": 185.9,
+      "size": 6.5,
+      "bind": "form.footer"
+    }
+  ]
+}

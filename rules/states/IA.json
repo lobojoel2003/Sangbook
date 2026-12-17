@@ -1,0 +1,218 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "IA",
+  "name": "Iowa",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Iowa Department of Natural Resources",
+    "program": "Ginseng Program",
+    "url": "https://www.iowadnr.gov"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "571 IAC 78 (ginseng harvesting and sale)",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.78.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "ARC 9909C (ginseng rule text)",
+      "url": "https://www.legis.iowa.gov/docs/aco/arc/9909C.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Iowa DNR licenses and fees",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "10-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "11-20"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-15"
+      }
+    ],
+    "notes": "No possession of or business in green roots Nov 21 – Aug 31. Permitted harvesters sell Sep 1 – Mar 15."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "ginseng harvester permit",
+    "photo_id_required": true,
+    "notes": "Valid Sep 1 – Mar 15."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "The harvester must show the permit to the landowner on request. No harvest on state lands."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "Three or more prongs and a stalk with red berries; at least five stem scars; plant seeds within 100 ft."
+  },
+  "records": {
+    "retention_years": 3,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "digger_license",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Green weight is converted to dry at 3.3:1. Retain for 3 years after the permit expires."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.3,
+    "appointment_required": true,
+    "certified_by": "Iowa DNR",
+    "weight_receipt_after": "03-31",
+    "notes": "Inventory as of Apr 1 is weight-certified by a DNR agent by appointment."
+  },
+  "reporting": {
+    "periodic": "Monthly record copies by the 15th; Apr 1 inventory."
+  },
+  "dealer": {
+    "license_required": true,
+    "license_expires": "03-31",
+    "fee_note": "$250 resident / $500 nonresident."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Adair",
+    "Adams",
+    "Allamakee",
+    "Appanoose",
+    "Audubon",
+    "Benton",
+    "Black Hawk",
+    "Boone",
+    "Bremer",
+    "Buchanan",
+    "Buena Vista",
+    "Butler",
+    "Calhoun",
+    "Carroll",
+    "Cass",
+    "Cedar",
+    "Cerro Gordo",
+    "Cherokee",
+    "Chickasaw",
+    "Clarke",
+    "Clay",
+    "Clayton",
+    "Clinton",
+    "Crawford",
+    "Dallas",
+    "Davis",
+    "Decatur",
+    "Delaware",
+    "Des Moines",
+    "Dickinson",
+    "Dubuque",
+    "Emmet",
+    "Fayette",
+    "Floyd",
+    "Franklin",
+    "Fremont",
+    "Greene",
+    "Grundy",
+    "Guthrie",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Harrison",
+    "Henry",
+    "Howard",
+    "Humboldt",
+    "Ida",
+    "Iowa",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Johnson",
+    "Jones",
+    "Keokuk",
+    "Kossuth",
+    "Lee",
+    "Linn",
+    "Louisa",
+    "Lucas",
+    "Lyon",
+    "Madison",
+    "Mahaska",
+    "Marion",
+    "Marshall",
+    "Mills",
+    "Mitchell",
+    "Monona",
+    "Monroe",
+    "Montgomery",
+    "Muscatine",
+    "O'Brien",
+    "Osceola",
+    "Page",
+    "Palo Alto",
+    "Plymouth",
+    "Pocahontas",
+    "Polk",
+    "Pottawattamie",
+    "Poweshiek",
+    "Ringgold",
+    "Sac",
+    "Scott",
+    "Shelby",
+    "Sioux",
+    "Story",
+    "Tama",
+    "Taylor",
+    "Union",
+    "Van Buren",
+    "Wapello",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Winnebago",
+    "Winneshiek",
+    "Woodbury",
+    "Worth",
+    "Wright"
+  ],
+  "notes": [
+    "Chapter 78 was rewritten by ARC 0268D, effective Jun 17, 2026; check these rules against the new text."
+  ]
+}

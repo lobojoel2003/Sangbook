@@ -1,0 +1,194 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "AL",
+  "name": "Alabama",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Alabama Department of Agriculture & Industries",
+    "program": "Plant Protection — Ginseng Program",
+    "url": "https://agi.alabama.gov/plantprotection/ginseng/"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "Code of Alabama § 9-13-242 (ginseng seasons and permits)",
+      "url": "https://law.justia.com/codes/alabama/title-9/chapter-13/article-10/section-9-13-242",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Code of Alabama § 9-13-244 (dealer records)",
+      "url": "https://law.justia.com/codes/alabama/2018/title-9/chapter-13/article-10/section-9-13-244/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Ala. Admin. Code ch. 80-10-13 (ginseng)",
+      "url": "https://www.law.cornell.edu/regulations/alabama/title-80/marketing/chapter-80-10-13",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "ADAI Plant Protection — Ginseng",
+      "url": "https://agi.alabama.gov/plantprotection/ginseng/",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-31"
+    },
+    "green_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-15",
+        "end": "03-31"
+      }
+    ],
+    "notes": "§ 9-13-242(a) has been read as ending Dec 13 while § 9-13-242(h) and the department's collector form say Dec 31; Dec 31 is used here. Selling season Sep 15 – Mar 31 with no separate green and dry windows; roots may be sold later only if state-weighed and receipted by Mar 31."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "collector registration",
+    "photo_id_required": true,
+    "notes": "Annual collector registration ($10)."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "state_land": "unknown",
+    "national_forest": "prohibited",
+    "notes": "Written permission from the owner or agent unless the land is open to public collection."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "At least three five-leaf prongs; no plants with unripe (green) fruit; plant ripe berries at the site."
+  },
+  "records": {
+    "retention_years": 5,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "digger_license",
+      "harvest_county",
+      "harvest_month",
+      "condition",
+      "weight",
+      "purchase_date",
+      "digger_signature",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Department forms record the transaction date, month collected, county, weight, seller permit number and seller signature. Retention period not confirmed; 5 years is used as a conservative default."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Commissioner of Agriculture & Industries",
+    "weight_receipt_after": "03-31",
+    "notes": "The Commissioner verifies weight before an export permit is issued. Dealers may not hold uncertified roots past the season without a state weight receipt."
+  },
+  "reporting": {
+    "annual_report_due": "08-01",
+    "annual_report_name": "Copies of purchase records to the Commissioner"
+  },
+  "dealer": {
+    "license_required": true,
+    "fee_note": "$100 annual. Registration dates differ between the rule (by Aug 1) and department forms; check with ADAI."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true,
+    "keep_separate": true,
+    "notes": "Uncertified out-of-state roots must go back within 30 days."
+  },
+  "counties": [
+    "Autauga",
+    "Baldwin",
+    "Barbour",
+    "Bibb",
+    "Blount",
+    "Bullock",
+    "Butler",
+    "Calhoun",
+    "Chambers",
+    "Cherokee",
+    "Chilton",
+    "Choctaw",
+    "Clarke",
+    "Clay",
+    "Cleburne",
+    "Coffee",
+    "Colbert",
+    "Conecuh",
+    "Coosa",
+    "Covington",
+    "Crenshaw",
+    "Cullman",
+    "Dale",
+    "Dallas",
+    "DeKalb",
+    "Elmore",
+    "Escambia",
+    "Etowah",
+    "Fayette",
+    "Franklin",
+    "Geneva",
+    "Greene",
+    "Hale",
+    "Henry",
+    "Houston",
+    "Jackson",
+    "Jefferson",
+    "Lamar",
+    "Lauderdale",
+    "Lawrence",
+    "Lee",
+    "Limestone",
+    "Lowndes",
+    "Macon",
+    "Madison",
+    "Marengo",
+    "Marion",
+    "Marshall",
+    "Mobile",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Perry",
+    "Pickens",
+    "Pike",
+    "Randolph",
+    "Russell",
+    "Shelby",
+    "St. Clair",
+    "Sumter",
+    "Talladega",
+    "Tallapoosa",
+    "Tuscaloosa",
+    "Walker",
+    "Washington",
+    "Wilcox",
+    "Winston"
+  ],
+  "notes": []
+}

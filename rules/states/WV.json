@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "WV",
+  "name": "West Virginia",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "West Virginia Division of Forestry",
+    "program": "Ginseng Program",
+    "url": "https://wvforestry.com/ginseng-program/"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "W. Va. Code § 19-1A-3a (ginseng)",
+      "url": "https://code.wvlegislature.gov/19-1A-3a/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "WV Division of Forestry — Ginseng program",
+      "url": "https://wvforestry.com/ginseng-program/",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Monongahela National Forest — Ginseng permits",
+      "url": "https://www.fs.usda.gov/r09/monongahela/permits/ginseng-permits",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "11-30"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "Diggers sell to dealers until Mar 31; no green/dry split was found."
+  },
+  "digger": {
+    "license_required": false,
+    "photo_id_required": true,
+    "photo_id_copy_required": true,
+    "notes": "Diggers must show a government photo ID; keep a photocopy."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": true,
+    "state_land": "prohibited",
+    "national_forest": "permit",
+    "notes": "Written permission, carried while digging (company land included). Monongahela National Forest: $20 permit per district, 95 plants a season, 24 a day."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true
+  },
+  "records": {
+    "retention_years": 10,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_address",
+      "photo_id_number",
+      "condition",
+      "weight",
+      "purchase_date",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Division forms with the name, address and a photocopy of photo ID for every party."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Director, WV Division of Forestry",
+    "weight_receipt_after": "03-31",
+    "notes": "All West Virginia ginseng is certified before leaving the state."
+  },
+  "reporting": {
+    "periodic": "Monthly reports."
+  },
+  "dealer": {
+    "license_required": true,
+    "fee_note": "$100 a year ($120 late)."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Barbour",
+    "Berkeley",
+    "Boone",
+    "Braxton",
+    "Brooke",
+    "Cabell",
+    "Calhoun",
+    "Clay",
+    "Doddridge",
+    "Fayette",
+    "Gilmer",
+    "Grant",
+    "Greenbrier",
+    "Hampshire",
+    "Hancock",
+    "Hardy",
+    "Harrison",
+    "Jackson",
+    "Jefferson",
+    "Kanawha",
+    "Lewis",
+    "Lincoln",
+    "Logan",
+    "Marion",
+    "Marshall",
+    "Mason",
+    "McDowell",
+    "Mercer",
+    "Mineral",
+    "Mingo",
+    "Monongalia",
+    "Monroe",
+    "Morgan",
+    "Nicholas",
+    "Ohio",
+    "Pendleton",
+    "Pleasants",
+    "Pocahontas",
+    "Preston",
+    "Putnam",
+    "Raleigh",
+    "Randolph",
+    "Ritchie",
+    "Roane",
+    "Summers",
+    "Taylor",
+    "Tucker",
+    "Tyler",
+    "Upshur",
+    "Wayne",
+    "Webster",
+    "Wetzel",
+    "Wirt",
+    "Wood",
+    "Wyoming"
+  ],
+  "notes": []
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/state-rules.schema.json",
+  "state": "MD",
+  "name": "Maryland",
+  "version": "2026.12.0",
+  "effective_from": "2026-09-01",
+  "agency": {
+    "name": "Maryland Department of Agriculture",
+    "program": "Ginseng Management Program",
+    "url": "https://mda.maryland.gov/plants-pests/Pages/ginseng_mgmt_program.aspx"
+  },
+  "verification": {
+    "status": "draft",
+    "last_reviewed": "2026-12-17",
+    "notes": "Compiled from the agency's public pages, statutes and administrative code (search extracts; primary text not yet read end to end). Not confirmed by the state program."
+  },
+  "sources": [
+    {
+      "title": "MDA Ginseng Management Program",
+      "url": "https://mda.maryland.gov/plants-pests/Pages/ginseng_mgmt_program.aspx",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Application for Ginseng Collecting Permit",
+      "url": "https://mda.maryland.gov/plants-pests/Documents/Application-for-Ginseng-Collecting-Permit.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Ginseng Dealer Application (2025)",
+      "url": "https://mda.maryland.gov/plants-pests/Documents/2025_GinsengDealerApplication.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "MDA Ag Brief — Ginseng",
+      "url": "https://mda.maryland.gov/Documents/ag_brief/AgBrief_Ginseng.pdf",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "season": {
+    "harvest": {
+      "start": "09-01",
+      "end": "12-01"
+    },
+    "green_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "dry_purchase": [
+      {
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "notes": "COMAR 15.06.03.03 and the collector form give Sep 1 – Dec 1 (an older brief says Dec 15). Separate dealer buying windows were not found; Sep 1 – Mar 31 is assumed."
+  },
+  "digger": {
+    "license_required": true,
+    "license_label": "ginseng collecting permit",
+    "photo_id_required": true,
+    "notes": "Annual permit ($2); apply after Jul 1 and by Oct 31. Collectors may sell only to MDA-licensed dealers."
+  },
+  "land": {
+    "landowner_permission_required": true,
+    "written_permission_required": false,
+    "state_land": "prohibited",
+    "national_forest": "unknown",
+    "notes": "DNR state lands have been closed to ginseng harvest since 2013."
+  },
+  "plant": {
+    "min_age_years": 5,
+    "min_prongs": 3,
+    "plant_seeds": true,
+    "attestation_required": true,
+    "notes": "At least three five-leaflet prongs; no plants with green berries; replant the seed."
+  },
+  "records": {
+    "retention_years": 3,
+    "purchase_form": "generic-purchase-record",
+    "permission_form": "landowner-permission",
+    "serial_format": "{state}-{season}-{seq:05}",
+    "serial_source": "dealer",
+    "required_fields": [
+      "digger_name",
+      "digger_license",
+      "harvest_county",
+      "condition",
+      "weight",
+      "purchase_date",
+      "price",
+      "harvest_year"
+    ],
+    "separate_green_and_dry_forms": false,
+    "notes": "Collector name and permit number, Maryland county collected, weight and amount paid."
+  },
+  "scale": {
+    "legal_for_trade_required": true,
+    "notes": "Weights & measures law requires a legal-for-trade scale for sales by weight."
+  },
+  "certification": {
+    "required_before_export": true,
+    "drying_ratio": 3.0,
+    "appointment_required": false,
+    "certified_by": "Maryland Department of Agriculture",
+    "notes": "MDA certifies before export."
+  },
+  "reporting": {
+    "notes": "Sales and export transactions are reported to MDA; due date not confirmed."
+  },
+  "dealer": {
+    "license_required": true,
+    "fee_note": "$20 annual."
+  },
+  "out_of_state": {
+    "origin_certificate_required": true
+  },
+  "counties": [
+    "Allegany",
+    "Anne Arundel",
+    "Baltimore",
+    "Baltimore City",
+    "Calvert",
+    "Caroline",
+    "Carroll",
+    "Cecil",
+    "Charles",
+    "Dorchester",
+    "Frederick",
+    "Garrett",
+    "Harford",
+    "Howard",
+    "Kent",
+    "Montgomery",
+    "Prince George's",
+    "Queen Anne's",
+    "Somerset",
+    "St. Mary's",
+    "Talbot",
+    "Washington",
+    "Wicomico",
+    "Worcester"
+  ],
+  "notes": []
+}
