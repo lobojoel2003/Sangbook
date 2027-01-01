@@ -24,16 +24,16 @@ thiserror.workspace = true
 chrono.workspace = true
 log.workspace = true
 base64.workspace = true
-rusqlite = { version = "0.37", default-features = false, features = ["bundled-sqlcipher-vendored-openssl", "chrono"] }
-argon2 = { version = "0.5", default-features = false, features = ["alloc"] }
-chacha20poly1305 = { version = "0.10", default-features = false, features = ["alloc"] }
-getrandom = "0.2"
+rusqlite = { version = "0.44", default-features = false, features = ["bundled-sqlcipher-vendored-openssl", "chrono"] }
+argon2 = { version = "0.6", default-features = false, features = ["alloc"] }
+chacha20poly1305 = { version = "0.11", default-features = false, features = ["alloc"] }
+getrandom = "0.4"
 zeroize = "1"
-sha2 = "0.10"
-hmac = "0.12"
+sha2 = "0.11"
+hmac = "0.13"
 hex = "0.4"
 data-encoding = "2"
-qrcode = { version = "0.14", default-features = false }
+qrcode = { version = "0.15", default-features = false }
 csv = "1"
 serialport = { version = "4", optional = true, default-features = false }
 ureq = { version = "2", optional = true, default-features = false, features = ["tls"] }
